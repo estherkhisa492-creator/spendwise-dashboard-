@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpendWise | Financial Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <span class="logo-icon">S</span>
+                <h2>SpendWise</h2>
+            </div>
+
+            <p class="menu-label">MENU</p>
+
+            <nav class="navigation">
+                <a href="#" class="nav-item active">
+                    <span>▦</span> Dashboard
+                </a>
+                <a href="#" class="nav-item">
+                    <span>↗</span> Transactions
+                </a>
+                <a href="#" class="nav-item">
+                    <span>▤</span> Budgets
+                </a>
+                <a href="#" class="nav-item">
+                    <span>◷</span> Reports
+                </a>
+                <a href="#" class="nav-item">
+                    <span>⚙</span> Settings
+                </a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <div class="profile">
+                    <div class="avatar">JD</div>
+                    <div>
+                        <strong>Jane Doe</strong>
+                        <small>Personal Account</small>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Header -->
+            <header class="header">
+                <div>
+                    <h1>Dashboard</h1>
+                    <p>Welcome back, Jane! Here's your financial overview.</p>
+                </div>
+
+                <div class="header-actions">
+                    <span class="notification">♧</span>
+                    <span class="date">November 2026</span>
+                </div>
+            </header>
+
+            <!-- Overview -->
+            <section class="overview">
+                <div class="overview-card">
+                    <p>Total Monthly Budget</p>
+                    <h2>KSh 120,000</h2>
+                    <span class="positive">Your planned monthly budget</span>
+                </div>
+
+                <div class="overview-card">
+                    <p>Total Expenses</p>
+                    <h2>KSh 76,500</h2>
+                    <span class="negative">63.75% of your budget</span>
+                </div>
+
+                <div class="overview-card">
+                    <p>Remaining Balance</p>
+                    <h2>KSh 43,500</h2>
+                    <span class="positive">36.25% available</span>
+                </div>
+            </section>
+
+            <!-- Category Cards -->
+            <section class="categories">
+                <div class="section-heading">
+                    <div>
+                        <h2>Spending Categories</h2>
+                        <p>Your monthly spending breakdown</p>
+                    </div>
+                    <span class="period">This Month</span>
+                </div>
+
+                <div class="card-grid">
+
+                    <a href="#" class="category-card food">
+                        <div class="card-top">
+                            <span class="category-icon">🍔</span>
+                            <span class="percentage">75%</span>
+                        </div>
+                        <div>
+                            <h3>Food & Groceries</h3>
+                            <p>KSh 15,000 spent</p>
+                        </div>
+                        <div class="progress">
+                            <span style="width: 75%"></span>
+                        </div>
+                        <div class="card-bottom">
+                            <span>Budget</span>
+                            <strong>KSh 20,000</strong>
+                        </div>
+                    </a>
+
+                    <a href="#" class="category-card transport">
+                        <div class="card-top">
+                            <span class="category-icon">🚗</span>
+                            <span class="percentage">60%</span>
+                        </div>
+                        <div>
+                            <h3>Transport</h3>
+                            <p>KSh 6,000 spent</p>
+                        </div>
+                        <div class="progress">
+                            <span style="width: 60%"></span>
+                        </div>
+                        <div class="card-bottom">
+                            <span>Budget</span>
+                            <strong>KSh 10,000</strong>
+                        </div>
+                    </a>
+
+                    <a href="#" class="category-card rent">
+                        <div class="card-top">
+                            <span class="category-icon">🏠</span>
+                            <span class="percentage">100%</span>
+                        </div>
+                        <div>
+                            <h3>Rent</h3>
+                            <p>KSh 30,000 spent</p>
+                        </div>
+                        <div class="progress">
+                            <span style="width: 100%"></span>
+                        </div>
+                        <div class="card-bottom">
+                            <span>Budget</span>
+                            <strong>KSh 30,000</strong>
+                        </div>
+                    </a>
+
+                    <a href="#" class="category-card entertainment">
+                        <div class="card-top">
+                            <span class="category-icon">🎬</span>
+                            <span class="percentage">50%</span>
+                        </div>
+                        <div>
+                            <h3>Entertainment</h3>
+                            <p>KSh 5,000 spent</p>
+                        </div>
+                        <div class="progress">
+                            <span style="width: 50%"></span>
+                        </div>
+                        <div class="card-bottom">
+                            <span>Budget</span>
+                            <strong>KSh 10,000</strong>
+                        </div>
+                    </a>
+
+                    <a href="#" class="category-card savings">
+                        <div class="card-top">
+                            <span class="category-icon">💰</span>
+                            <span class="percentage">80%</span>
+                        </div>
+                        <div>
+                            <h3>Savings</h3>
+                            <p>KSh 16,000 saved</p>
+                        </div>
+                        <div class="progress">
+                            <span style="width: 80%"></span>
+                        </div>
+                        <div class="card-bottom">
+                            <span>Target</span>
+                            <strong>KSh 20,000</strong>
+                        </div>
+                    </a>
+
+                    <a href="#" class="category-card utilities">
+                        <div class="card-top">
+                            <span class="category-icon">💡</span>
+                            <span class="percentage">40%</span>
+                        </div>
+                        <div>
+                            <h3>Utilities</h3>
+                            <p>KSh 4,500 spent</p>
+                        </div>
+                        <div class="progress">
+                            <span style="width: 40%"></span>
+                        </div>
+                        <div class="card-bottom">
+                            <span>Budget</span>
+                            <strong>KSh 11,250</strong>
+                        </div>
+                    </a>
+
+                </div>
+            </section>
+
+            <footer class="footer">
+                <p>© 2026 SpendWise. Manage your money wisely.</p>
+            </footer>
+
+        </main>
+    </div>
+
+</body>
+</html>
